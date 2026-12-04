@@ -11,8 +11,8 @@ Initial Setup
 Clone the project repository:
 
 
-git clone https://github.com/SOK-Team-13/django_project.git
-cd django_project
+git clone https://github.com/milanovicmilos/SOK-Team-13.git
+cd SOK-Team-13
 Create a virtual environment (optional but recommended):
 
 python -m venv venv
